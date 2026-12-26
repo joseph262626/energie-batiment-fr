@@ -1,4 +1,4 @@
-"""Serveur MCP : expose les règles aux assistants IA (Claude Desktop, ChatGPT connecteurs, Cursor...).
+"""Serveur MCP : expose les règles aux assistants IA (Claude Desktop, ChatGPT connecteurs, Cursor…).
 Lancer : pip install "energie-batiment-fr[mcp]" puis `energie-batiment-fr-mcp`."""
 from mcp.server.fastmcp import FastMCP
 from . import regles
@@ -7,7 +7,7 @@ mcp = FastMCP("energie-batiment-fr")
 
 @mcp.tool()
 def decret_tertiaire(surface_m2: float, usage_tertiaire: bool = True) -> dict:
-    """Le bâtiment est-il assujetti au décret tertiaire ? Objectifs et déclaration OPERAT."""
+    """Le bâtiment est-il soumis au décret tertiaire ? Objectifs et déclaration OPERAT."""
     return regles.decret_tertiaire(surface_m2, usage_tertiaire)
 
 @mcp.tool()
