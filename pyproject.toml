@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "energie-batiment-fr"
+version = "0.1.0"
+description = "Règles énergie des bâtiments en France (décret tertiaire, BACS, CEE déstratification, DPE) + serveur MCP pour assistants IA"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Bureau d'Études des Énergies", email = "contact@bureau-detudes-des-energies.fr"}]
+requires-python = ">=3.10"
+keywords = ["decret tertiaire", "OPERAT", "BACS", "CEE", "destratification", "DPE", "MCP", "energie", "France"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0"]
+
+[project.urls]
+Homepage = "https://bureau-detudes-des-energies.fr"
+
+[project.scripts]
+energie-batiment-fr-mcp = "energie_batiment_fr.mcp_server:main"
